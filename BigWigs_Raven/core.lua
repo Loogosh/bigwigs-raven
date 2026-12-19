@@ -37,11 +37,9 @@ end
 
 function RavenBW:Print(msg) print_(msg) end
 
--- File export via DLL gate — disabled in this release build.
+-- File export via raw DLL gate (RavenEra() wrapper addon removed; RavenEraLib optional).
 local SEP = string.char(1)
-local DLL_FILE_DEBUG = false
 local function exportFile(path, text)
-	if not DLL_FILE_DEBUG then return false end
 	local lib = _G.RavenEraLib
 	if lib and lib.Sept then
 		local ok = pcall(lib.Sept, lib, "ExportFile", path, text)
@@ -314,7 +312,7 @@ function RavenBW:ProbeStop()
 	if exportFile(path, text) then
 		self:Print(("probe: %d lines written to %s"):format(probe.count, path))
 	else
-		self:Print(("probe: %d lines (file export disabled in this build)"):format(probe.count))
+		self:Print(("probe: %d lines, RavenEra gate missing"):format(probe.count))
 	end
 end
 

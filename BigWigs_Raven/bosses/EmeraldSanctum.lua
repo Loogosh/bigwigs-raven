@@ -131,8 +131,9 @@ RavenBW:AddBoss("Solnius", "Emerald Sanctum", function(zoneId)
 	end
 
 	function mod:OnBossEnable()
-		self:Log("SPELL_AURA_APPLIED", "Sleeping", "Sleep Visual DND")
-		self:Log("SPELL_AURA_REMOVED", "Awake", "Sleep Visual DND")
+		-- 25148 Sleep Visual DND (not in RavenCraft spells dump; GetSpellInfo ok).
+		self:Log("SPELL_AURA_APPLIED", "Sleeping", 25148)
+		self:Log("SPELL_AURA_REMOVED", "Awake", 25148)
 		self:RegisterEvent("CHAT_MSG_MONSTER_YELL")
 		self:RegisterEvent("UNIT_HEALTH")
 	end

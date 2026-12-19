@@ -1307,13 +1307,14 @@ RavenBW:AddBoss("King", "Tower of Karazhan", function(zoneId)
 	end
 
 	function mod:OnBossEnable()
-		self:Log("SPELL_CAST_START", "Fury", "King's Fury")
+		-- 51229/51224: client titles use U+2019 apostrophe; Log(id) → GetSpellInfo matches CLEU.
+		self:Log("SPELL_CAST_START", "Fury", 51229)
 		self:Log("SPELL_CAST_START", "Blunder", "Blunder")
 		self:Log("SPELL_DAMAGE", "Consume", "Consumption")
 		self:Log("SPELL_AURA_APPLIED", "Subservience", "Dark Subservience")
 		self:Log("SPELL_AURA_REMOVED", "SubservienceFade", "Dark Subservience")
 		self:Log("SPELL_AURA_APPLIED", "Charm", "Charming Presence")
-		self:Log("SPELL_AURA_APPLIED", "Glory", "Knight's Glory")
+		self:Log("SPELL_AURA_APPLIED", "Glory", 51224)
 		self:Log("SPELL_CAST_START", "Volley", "Shadow Bolt Volley")
 		self:Log("SPELL_CAST_START", "Empowered", "Empowered Shadow Bolt")
 		self:Log("SPELL_AURA_APPLIED", "Curse", "King's Curse")
