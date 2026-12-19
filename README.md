@@ -1,6 +1,6 @@
 # BigWigs for Raven
 
-Package: stock **BigWigs** + raid modules + **BigWigs_Raven** · Interface **11402**
+Package: stock **BigWigs** + raid modules + **BigWigs_Raven** · Interface **11402** · Version **v37-classic** / BigWigs_Raven **0.1.1**
 
 ## About
 

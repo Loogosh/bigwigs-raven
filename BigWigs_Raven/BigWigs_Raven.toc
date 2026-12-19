@@ -5,7 +5,7 @@
 ## Notes: RavenCraft's custom dungeons and raids for BigWigs: Emerald Sanctum, Karazhan, Timbermaw Hold, Black Morass.
 ## Notes-ruRU: Кастомные подземелья и рейды RavenCraft для BigWigs: Изумрудное святилище, Каражаy, Логово Племени Древа, Чёрные топи.
 ## Author: RavenUI
-## Version: 0.1.0
+## Version: 0.1.1
 ## Dependencies: BigWigs
 ## X-Category: Raid
 

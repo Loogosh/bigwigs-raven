@@ -22,8 +22,7 @@
 ## Notes-ptBR: BigWigs Onyxia Modules
 ## Notes-zhCN: 奥妮克希亚模块。
 ## Notes-zhTW: BigWigs Onyxia Modules
-## Version: v36-classic
-
+## Version: v37-classic
 ## LoadOnDemand: 1
 ## Dependencies: BigWigs
 
